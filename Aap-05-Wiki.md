@@ -65,15 +65,16 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  error message|  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 1165| Product removed | product removed  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error Message | |
+| 10 | Print All Products | Print Chosen | 4 products listed | 14 products listed | 10 demo products were already present, 4 products were manually added|
+| 11 | Deliver Product | id = 112,<br/> amount = 20 | quantity = 20 | quantity = 20 | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error Message | |
+| 13 | Sell Product | id = 102,<br/> amount = 5 | quantity = 5 |  | |
+| 13 a| Sell Product | id = 103,<br/> amount = 5 | quantity = 5 |  | |    
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 16 | Search Product | name = "Apple" | 7 Product Listed | 7 Product Listed | |
+| 17 | Low Stock | amount = 30 | 10 Products Listed | Restocked with 30 items | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
