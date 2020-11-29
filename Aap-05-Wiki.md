@@ -64,7 +64,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
+[Tests 1 to 7.txt] (https://github.com/hamoodjaffery/BNU/blob/master/app05-stock/testing%20add%20and%20remove.txt)   
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
