@@ -68,8 +68,8 @@ Once the basic menu is working then extend the menu to offer the following addit
 [Tests 8 to 17.txt](https://github.com/hamoodjaffery/BNU/blob/master/app05-stock/Testing%20sell.txt)   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList.
-* Stock App provides a user interface to the stock manager.
-* User can add, remove, edit, search, sell, deliver, restock and print low stock items and print all the stock items.
-* Input Reader reads typed text input from the standard text terminal. The text typed by a user is returned.
-* Stock management program for public.
+* It would have been better to add or remove the products via the barcode option or the serial number, increasing the stock manager's efficiency.
+* Empty stock items should give an alert of restocking at a min stock level.
+* Should not show the display empty stock products when selling. 
+* Sell receipt could be added to make it more user friendly.
+* Date and time of the delivery, remove, sell and add will also give a more friendly look.
