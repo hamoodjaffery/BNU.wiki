@@ -74,3 +74,4 @@ Once the basic menu is working then extend the menu to offer the following addit
 * Sell receipt could be added to make it more user friendly.
 * Date and time of the delivery, remove, sell and add will also give a more friendly look.
 * Having a graphical user interface instead of command line interface would be much better to use.
+* No handle of exceptions, when a user enters string and an integer is expected.
