@@ -69,12 +69,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 10 | Print All Products | Print Chosen | 4 products listed | 14 products listed | 10 demo products were already present, 4 products were manually added|
 | 11 | Deliver Product | id = 112,<br/> amount = 20 | quantity = 20 | quantity = 20 | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error Message | |
-| 13 | Sell Product | id = 102,<br/> amount = 5 | quantity = 5 |  | |
-| 13 a| Sell Product | id = 103,<br/> amount = 5 | quantity = 5 |  | |    
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
+| 13 | Sell Product | id = 102,<br/> amount = 5 |sell quantity = 5 | sell quantity = 5  | it worked |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 |sold quantity = 0 | sold quantity = 0 |it worked |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -5 | Error Message | Error Message  | sold 5 |   
 | 16 | Search Product | name = "Apple" | 7 Product Listed | 7 Product Listed | |
-| 17 | Low Stock | amount = 30 | 10 Products Listed | Restocked with 30 items | |
+| 17 | Low Stock | amount = 10 | 10 Products Listed | Restocked with 10 items | Restocked with 10 items | it worked |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
