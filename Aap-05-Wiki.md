@@ -68,4 +68,8 @@ Once the basic menu is working then extend the menu to offer the following addit
 [Tests 8 to 17.txt](https://github.com/hamoodjaffery/BNU/blob/master/app05-stock/Testing%20sell.txt)   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+* Stock manager provide access to the Stock ArrayList.
+* Stock App provides a user interface to the stock manager.
+* User can add, remove, edit, search, sell, deliver, restock and print low stock items and print all the stock items.
+* Input Reader reads typed text input from the standard text terminal. The text typed by a user is returned.
+* Stock management program for public.
