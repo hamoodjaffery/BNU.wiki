@@ -70,7 +70,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 ## Evaluation (10  Marks)
 * It would have been better to add or remove the products via the barcode option or the serial number, increasing the stock manager's efficiency.
 * Empty stock items should give an automatic alert of restocking at a min stock level.
-* Should not show the display empty stock products when selling. 
+* Should not display empty stock products when selling. 
 * Sell receipt could be added to make it more user friendly.
 * Date and time of the delivery, remove, sell and add will also give a more friendly look.
 * Having a graphical user interface instead of command line interface would be much better to use.
